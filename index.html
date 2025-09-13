@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bestie’s Corner 💖</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <h1>Bestie’s Corner 💖</h1>
+      <p>Riah • Uswa • Dita • Naya</p>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-gallery">
+          <img src="img/bes2.jpeg" alt="Foto Bestie 1" class="hero-img" />
+          <img src="img/bes1.jpeg" alt="Foto Bestie 2" class="hero-img" />
+          <img src="img/bes4.jpg" alt="Foto Bestie 3" class="hero-img" />
+        </div>
+        <p class="tagline">✨ Always Together ✨</p>
+      </section>
+    </main>
+
+    <nav class="menu">
+      <a href="#" onclick="openModal()" class="card pastel-pink">About Us</a>
+      <a href="blog/index.html" class="card pastel-mint">Blog</a>
+    </nav>
+
+    <!-- Modal -->
+    <div class="modal" id="aboutModal">
+      <div class="modal-content">
+        <h2>Pilih Bestie ✨</h2>
+        <a href="about-us/riah/index.html">Riah</a>
+        <a href="about-us/uswa/index.html">Uswa</a>
+        <a href="about-us/dita/index.html">Dita</a>
+        <a href="about-us/naya/index.html">Naya</a>
+        <a href="#" class="close-btn" onclick="closeModal()">Tutup</a>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2025 Bestie’s Corner • Dibuat dengan 💕</p>
+    </footer>
+
+    <script>
+      function openModal() {
+        document.getElementById("aboutModal").style.display = "flex";
+      }
+      function closeModal() {
+        document.getElementById("aboutModal").style.display = "none";
+      }
+    </script>
+  </body>
+</html>
