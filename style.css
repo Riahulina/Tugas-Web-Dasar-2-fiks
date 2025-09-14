@@ -3,14 +3,14 @@ body {
   font-family: "Poppins", sans-serif;
   margin: 0;
   padding: 0;
-  background: #ffd1ba;
+  background: rgb(253, 239, 233);
   color: #333;
   text-align: center;
 }
 
 /* === Header Umum === */
 header {
-  background: #ffd1ba;
+  background: #faded0;
   padding: 2rem 1rem;
   border-bottom-left-radius: 50px;
   border-bottom-right-radius: 50px;
@@ -76,10 +76,10 @@ header .tagline {
   box-shadow: 0 10px 18px rgba(0, 0, 0, 0.12);
 }
 .pastel-pink {
-  background: #fadadd;
+  background: rgb(254, 144, 184);
 }
 .pastel-mint {
-  background: #c7f9cc;
+  background: rgb(186, 246, 192);
 }
 
 /* === Modal === */
@@ -151,7 +151,7 @@ footer {
 .profile-container {
   max-width: 700px;
   margin: 50px auto;
-  background: #fc98bd;
+  background: #fac1d6;
   border-radius: 20px;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
   padding: 2rem;
@@ -237,7 +237,7 @@ footer {
 .memories-header {
   text-align: center;
   padding: 2rem 1rem;
-  background: #ffd1ba;
+  background: #faded0;
   border-bottom-left-radius: 40px;
   border-bottom-right-radius: 40px;
   margin-bottom: 2rem;
@@ -245,7 +245,7 @@ footer {
 .memories-header h1 {
   font-family: "Pacifico", cursive;
   font-size: 2.5rem;
-  color: #ffd1ba;
+  color: rgb(18, 18, 18);
   margin: 0;
 }
 .memories-header p {
@@ -265,7 +265,7 @@ footer {
 }
 
 .gallery-item {
-  background: rgb(247, 207, 187);
+  background: #eedcd3;
 
   border-radius: 12px;
   box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
