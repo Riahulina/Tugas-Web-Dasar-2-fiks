@@ -151,7 +151,7 @@ footer {
 .profile-container {
   max-width: 700px;
   margin: 50px auto;
-  background: #ffd1ba;
+  background: #fc98bd;
   border-radius: 20px;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
   padding: 2rem;
@@ -161,7 +161,7 @@ footer {
   width: 150px;
   height: 150px;
   border-radius: 50%;
-  border: 2px solid #ffb6c1; /* ungu manis */
+  border: 2px solid #fc98bd; /* ungu manis */
   object-fit: cover;
 }
 .profile-header h1 {
@@ -175,7 +175,7 @@ footer {
   margin-bottom: 1rem;
 }
 .btn-follow {
-  background: #fb7baa;
+  background: #fc6fa3;
   color: #fff;
   border: none;
   padding: 10px 25px;
@@ -194,7 +194,7 @@ footer {
   margin: 2rem 0;
 }
 .profile-tabs button {
-  border: 2px solid #ffa5b3;
+  border: 2px solidrgb(251, 219, 224);
   background: none;
   padding: 8px 20px;
   border-radius: 25px;
@@ -204,7 +204,7 @@ footer {
 }
 .profile-tabs button.active,
 .profile-tabs button:hover {
-  background: #ffb6c1;
+  background: rgb(250, 207, 213);
   color: white;
 }
 .profile-info {
@@ -265,7 +265,7 @@ footer {
 }
 
 .gallery-item {
-  background: rgb(248, 156, 110);
+  background: rgb(247, 207, 187);
 
   border-radius: 12px;
   box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
