@@ -3,7 +3,7 @@ body {
   font-family: "Poppins", sans-serif;
   margin: 0;
   padding: 0;
-  background: #ffd1ba;
+  background: rgb(248, 229, 220);
   color: #333;
   text-align: center;
 }
@@ -76,10 +76,10 @@ header .tagline {
   box-shadow: 0 10px 18px rgba(0, 0, 0, 0.12);
 }
 .pastel-pink {
-  background: #fadadd;
+  background: rgb(251, 180, 187);
 }
 .pastel-mint {
-  background: #c7f9cc;
+  background: rgb(192, 252, 198);
 }
 
 /* === Modal === */
@@ -151,7 +151,7 @@ footer {
 .profile-container {
   max-width: 700px;
   margin: 50px auto;
-  background: #fc98bd;
+  background: rgb(248, 183, 207);
   border-radius: 20px;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
   padding: 2rem;
@@ -161,7 +161,7 @@ footer {
   width: 150px;
   height: 150px;
   border-radius: 50%;
-  border: 2px solid #fc98bd; /* ungu manis */
+  border: 2px solidrgb(255, 148, 187); /* ungu manis */
   object-fit: cover;
 }
 .profile-header h1 {
@@ -175,7 +175,7 @@ footer {
   margin-bottom: 1rem;
 }
 .btn-follow {
-  background: #fc6fa3;
+  background: rgb(254, 142, 183);
   color: #fff;
   border: none;
   padding: 10px 25px;
@@ -185,7 +185,7 @@ footer {
   transition: 0.3s;
 }
 .btn-follow:hover {
-  background: #fc8e9e;
+  background: rgb(242, 152, 165);
 }
 .profile-tabs {
   display: flex;
@@ -194,7 +194,7 @@ footer {
   margin: 2rem 0;
 }
 .profile-tabs button {
-  border: 2px solidrgb(251, 219, 224);
+  border: 2px solid rgb(251, 219, 224);
   background: none;
   padding: 8px 20px;
   border-radius: 25px;
@@ -204,7 +204,7 @@ footer {
 }
 .profile-tabs button.active,
 .profile-tabs button:hover {
-  background: rgb(250, 207, 213);
+  background: rgb(255, 218, 223);
   color: white;
 }
 .profile-info {
@@ -245,7 +245,7 @@ footer {
 .memories-header h1 {
   font-family: "Pacifico", cursive;
   font-size: 2.5rem;
-  color: #ffd1ba;
+  color: rgb(24, 23, 22);
   margin: 0;
 }
 .memories-header p {
